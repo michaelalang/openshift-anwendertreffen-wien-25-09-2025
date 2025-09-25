@@ -1,0 +1,2 @@
+# generate a token that has privileged to inject traces into tempo-gateway
+# oc create token <serviceAccountName> > token

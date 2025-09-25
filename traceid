@@ -1,0 +1,10 @@
+#!/usr/bin/python3
+import opentelemetry.sdk.trace.id_generator as idg
+
+while True:
+    span = hex(idg.RandomIdGenerator().generate_span_id())
+    if len(span) == 18:
+        break
+
+trace = hex(idg.RandomIdGenerator().generate_trace_id())
+print(f"00-{trace[2:]}-{span[2:]}-01")
